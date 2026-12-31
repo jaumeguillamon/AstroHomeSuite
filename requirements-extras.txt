@@ -1,0 +1,7 @@
+# Optional Scientific & FITS/TIFF Inspection Extras for AstroHomeSuite (Windows 11 x64)
+# Core AstroHomeSuite engines (win_paths.py, sync_engine.py, wbpp_engine.py, dso_library.py) require ZERO external packages.
+# Install these extras with Install-AstroHomeSuite-Extras.cmd if you want full FITS header inspection & 16/32-bit TIFF processing:
+astropy>=6.1.0
+numpy>=2.0.0
+Pillow>=10.4.0
+tifffile>=2024.8.30
